@@ -15,3 +15,4 @@
 - Portrait tiles render matching full-frame image crops and use deterministic center-out motion, with 3D transforms limited to desktop.
 - Keep active routes focused on the public legal website and preserve historical Cloud migrations for existing database continuity.
 - Serve `/sitemap.xml` from a TanStack route generated from explicit route sitemap flags so public URLs follow the route inventory.
+- Keep retired public-host redirects in request middleware and scope them to the retired production hostname so preview hosts remain accessible.
