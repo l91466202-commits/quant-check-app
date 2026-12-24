@@ -241,10 +241,8 @@ function Landing() {
 
       {/* Header */}
       <header
-        className={`fixed inset-x-0 top-0 z-40 border-b backdrop-blur-md transition-colors duration-300 ${
-          overHero
-            ? "border-white/10 bg-black/10 text-white"
-            : "border-border bg-background/80 text-foreground"
+        className={`fixed inset-x-0 top-0 z-40 transition-colors duration-300 ${
+          overHero ? "text-white" : "text-foreground"
         }`}
       >
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-2.5 sm:px-6 sm:py-4">
