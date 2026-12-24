@@ -248,16 +248,13 @@ function Landing() {
         }`}
       >
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-2.5 sm:px-6 sm:py-4">
-          <a href="#home" className="flex min-w-0 items-center gap-2">
+          <a href="#home" aria-label="Home" className="flex min-w-0 items-center gap-2">
             <span
               className={`grid h-8 w-8 shrink-0 place-items-center rounded-full border ${
                 overHero ? "border-white/30" : "border-border"
               }`}
             >
               <Scale className="h-4 w-4" />
-            </span>
-            <span className="truncate font-display text-sm font-bold tracking-tight sm:text-base">
-              Adv. Rajeshkumar L. Yadav
             </span>
           </a>
           <nav className="hidden items-center gap-6 lg:flex">
